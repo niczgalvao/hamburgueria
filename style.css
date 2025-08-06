@@ -1,0 +1,155 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding:0;
+    color:#3b3030;
+    background-color : #ffdab9  ;
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+footer{
+    color: #ffffff;
+    margin-top: 500px;
+    text-align: center;
+    background-color:#333333;
+    padding: 15px;
+    
+}
+
+
+
+
+h1 {
+    background-color: #571616;
+    background-size: 100px;
+    box-shadow: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #FFD700;
+    margin-top: 0;
+    font-size: 3.2em;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    border-bottom: 12px solid #310f0f;
+    border-radius: 0 0 20px 20px;
+  }
+
+
+a {
+text-decoration: none; 
+color: #e6e4e4; 
+font-weight: bold;
+font-size: 25 px;
+}
+
+a:hover {
+color: #c5a641; 
+text-decoration: underline; 
+}
+
+
+
+
+
+
+
+
+input{
+background-color: transparent;
+
+
+
+}
+
+button {
+background: #e74c3c;
+color: #f1f1f1;
+border: none;
+border-radius: 8px;
+padding: 10px 28px;
+font-size: 1.05em;
+font-weight: 400;
+transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+background: #c0392b;
+transform: translateY(-2px) scale(1.03);
+}
+
+
+h2 {
+    text-align: center;
+    color: #FF8C00;
+    margin-bottom: 20px;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px; 
+    color: #222;
+    padding: 20px 0;
+}
+
+.product-item {
+    background: linear-gradient(135deg, #fff 80%, #ffe5e5 100%);
+    border: 1.5px solid #e0e0e0;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.11);
+    padding: 22px 18px 20px 18px;
+    text-align: center;
+    width: 220px;
+    transition: box-shadow 0.2s, transform 0.2s, border 0.2s;
+    cursor: pointer;
+    position: relative;
+}
+
+.product-item:hover {
+    box-shadow: 0 8px 22px rgba(211,47,47,0.13), 0 1.5px 8px rgba(0,0,0,0.09);
+    
+    border: 2px solid #d32f2f;
+    z-index: 2;
+}
+
+.product-item img {
+    max-width: 100%;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    background: #faf8f8;
+    box-shadow: 0 1px 4px rgba(211,47,47,0.03);
+}
+
+.product-item h3 {
+    color: #d32f2f;
+    margin: 0 0 7px 0;
+    font-size: 1.19em;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.product-item p {
+    font-size: 1em;
+    color: #333;
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+.product-item .price {
+    font-size: 1.13em;
+    color: #388e3c;
+    font-weight: bold;
+    margin-top: 4px;
+    display: block;
+}
+ 
